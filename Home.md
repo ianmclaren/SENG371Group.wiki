@@ -1,1 +1,8 @@
-Welcome to the SENG371Group wiki!
+SENG371 Group 4 Wiki
+
+Eduardo Szeckir
+Abi Chowdhury
+Rebecca Marshall
+Stefan Esquivel
+Ian McLaren
+Luke Unruh
