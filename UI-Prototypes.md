@@ -1,5 +1,3 @@
-# UI Prototypes
-
 ## Courses Overview Page
 
 This is where the main page UI will go
