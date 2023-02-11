@@ -12,6 +12,4 @@
 <img src="https://user-images.githubusercontent.com/66138108/218197062-8bf67514-c68d-4948-b07f-0656398b6951.PNG" width="600">
 
 ## Discussions Page
-<img src="https://user-images.githubusercontent.com/66138108/218198400-8cf33c59-26d4-43ed-bf9a-9f65e9b61280.PNG" width="600">
-
 ![image](https://user-images.githubusercontent.com/36519984/218245264-81809e92-b599-4552-88ef-ef5ce42e94fa.png)
