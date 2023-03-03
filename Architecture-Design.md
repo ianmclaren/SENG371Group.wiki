@@ -18,4 +18,4 @@ Below is the new architectural diagram that supports the new requirements.
 
 ![M1_Architecture_Diagram](https://user-images.githubusercontent.com/54053006/222802459-2bd2ad64-65d4-4069-a854-043f76f54c40.jpg)
 
-In the project's second stage, the diagram supports the option for a dark mode and additional customization available with the settings service. Also, users may customize their profile by adding a profile picture using the account service. And lastly, the new requirements expand on the existing architecture by including an Assignment Management service which allows students to manage their course load with a built-in kanban board.
+In the project's second stage, the diagram supports the option for a dark mode and additional customization available with the account settings service. Also, using this service, users may customize their profile by adding a profile picture. And lastly, the new requirements expand on the existing architecture by including an Assignment Management service which allows students to manage their course load with a built-in kanban board.
