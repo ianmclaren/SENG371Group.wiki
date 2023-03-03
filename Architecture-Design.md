@@ -16,6 +16,6 @@ The cross-referencing of data and what features are available will come from the
 
 Below is the new architectural diagram that supports the new requirements.
 
-![M1_Architecture_Diagram](https://user-images.githubusercontent.com/54053006/222631335-bf9cc1fa-dcde-480a-8635-1bf9a686aea3.jpg)
+![M1_Architecture_Diagram](https://user-images.githubusercontent.com/54053006/222802459-2bd2ad64-65d4-4069-a854-043f76f54c40.jpg)
 
 In the project's second stage, the diagram supports the option for a dark mode and additional customization available with the settings service. Also, users may customize their profile by adding a profile picture using the account service. And lastly, the new requirements expand on the existing architecture by including an Assignment Management service which allows students to manage their course load with a built-in kanban board.
