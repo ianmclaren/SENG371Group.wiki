@@ -1,6 +1,6 @@
 # Architecture Design
 
-## Inital Archtecture
+## Initial Archtecture
 
 Below is the architectural diagram of the initial requirements for this project.
 
@@ -8,7 +8,7 @@ Below is the architectural diagram of the initial requirements for this project.
 
 The architecture follows that users (mainly instructors and students) will access the page through the web client. By logging in, they will request data related to their specific case.
 
-A _Filtered features_ service will adapt the UI on their end so that they only see features that make sense.
+A _Filtered features_ service will adapt the UI on their end so that they only see parts that make sense.
 
 The cross-referencing of data and what features are available will come from the LMS; the database will contain course/student/instructor information. Each service can be called to generate the necessary UIs depending on each use case.
 
