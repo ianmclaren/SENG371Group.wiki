@@ -4,7 +4,7 @@
 
 Below is the architectural diagram of the initial requirements for this project.
 
-![architecture_dg_seng371_version_1](https://user-images.githubusercontent.com/50898635/218205686-64f7f026-ed58-4eb9-b821-4c337b9bd30e.jpg)
+![M1_Architecture_Diagram](https://user-images.githubusercontent.com/54053006/222802304-d1712b2d-bac8-4240-8c06-3f438214b169.jpg)
 
 The architecture follows that users (mainly instructors and students) will access the page through the web client. By logging in, they will request data related to their specific case.
 
