@@ -1,3 +1,10 @@
+During Milestone four, this project’s client Course Land requested four significant feature changes to the DimSpace LMS. These changes are:
+1. Add a feature to toggle on dark-mode UI
+2. Add a user customizability feature that allows for the modification of fonts, site colours, and themes
+3. Add a feature that allows users to add a profile picture to your account
+4. Add a feature that adds a Kanban for assignment and task organization
+
+
 # Root Cause Analysis
 ![fish-bone-diagrams-dark-mode-fbd drawio (1)](https://user-images.githubusercontent.com/54053006/227100165-535c07c6-497c-4d97-9a1f-29b8f2cc76aa.png)
 ![fish-bone-diagrams-user-customizability-fbd drawio (1)](https://user-images.githubusercontent.com/54053006/227100385-9678fc52-a8f0-467e-b6fe-2cdc4b0579b8.png)
