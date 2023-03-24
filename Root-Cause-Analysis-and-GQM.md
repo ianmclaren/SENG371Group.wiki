@@ -108,14 +108,14 @@ Upon determining the primary reasons for this feature request, which include use
 **Question**: How can DimSpace ensure that uploading a profile picture is intuitive?
 
 - **Metrics**:
-    - Measure the amount of clicks from login to uploading a profile picture to account page
-    - Poll the users about how intuative and easy the upload process is
+    - Measure the number of clicks from login to uploading a profile picture to the account page
+    - Poll the users about how intuitive and easy the upload process is
 
-**Question**: How has the implementation increased user engagment on the platform?
+**Question**: How has the implementation increased user engagement on the platform?
 
 - **Metrics**:
     - Poll users who how uploading a profile picture to personalize their account helps them use the platform
-    - Observe the egagement metrics on the website and determine if they increase after the implementation of the feature
+    - Observe the engagement metrics on the website and determine if they increase after the implementation of the feature
 
 After employing RCM, the DimSpaces developers determined that the primary reasons for requesting a feature that enables users to add a profile picture to their account are user experience and engagement. By embracing the GQM approach, the team has now pinpointed the essential metrics to assess the effectiveness of this feature's implementation.
 
@@ -123,7 +123,7 @@ After employing RCM, the DimSpaces developers determined that the primary reason
 This section applies RCA and GQM methods to examine the request for a kanban feature to help students organize their assignments and tasks in the LMS.
 
 ## RCA
-The final feature requested by the client involves adding a kanban board to assist students in organizing their assignments and tasks. Using RCA, the development team pinpointed four crucial factors driving this request: efficiency, task management, performance, and user experience. The FBD provides a graphical illustration of these elements and the foundational reasons that contribute to the demand for this feature.
+The final feature requested by the client involves adding a kanban board to assist students in organizing their assignments and tasks. Using RCA, the development team pinpointed four crucial factors driving this request: efficiency, task management, performance, and user experience. The FBD provides a graphical illustration of these elements and the foundational reasons contributing to this feature's demand.
 
 ![fish-bone-diagrams-kanban-board-fbd drawio (1)](https://user-images.githubusercontent.com/54053006/227100284-dcfbfc66-f7e1-49ce-a2d2-30bb7252ff49.png)
 
@@ -131,9 +131,9 @@ The DimSpace team identifies that this feature mainly deals with user experience
 
 ## GQM
 
-Upon determining the primary reasons for this feature request, which include user experence, task managment, and efficiency, the following GQM outlines the process for incorporating this feature.
+Upon determining the primary reasons for this feature request, which include user experience, task management, and efficiency, the following GQM outlines the process for incorporating this feature.
 
-**Goal**: Successfully implement a kanban board feature in DimSpace to help students organize their assignments and tasks, thereby enhancing user experence, task managment, and efficiency.
+**Goal**: Successfully implement a kanban board feature in DimSpace to help students organize their assignments and tasks, enhancing user experience, task management, and efficiency.
 
 **Question**: What is the demand for a kanban board feature?
     
@@ -141,10 +141,20 @@ Upon determining the primary reasons for this feature request, which include use
     - Results of the number of users that want this feature through the use of polls
     - Record the number of users that use this feature after deployment
 
-**Question**: How will this feature impove the efficency of students getting their tasks done?
+**Question**: How will this feature improve students' efficiency in completing their tasks?
     
 - **Metrics**:
-    - Results of the number of users that want this feature through the use of polls
-    - Record the number of users that use this feature after deployment
+    - Poll users if this feature helps them complete work faster
+    - During the beta phase, record the average time it takes to complete an assignment and determine if it increases
+
+**Question**: How has implementing the kanban board feature affected user satisfaction, engagement, and task management?
+- **Metrics**:
+    - Poll users measuring satisfaction with the kanban board feature
+    - Observe the engagement metrics on the website and determine if they increase after the implementation of the feature
+
+By adopting the GQM methodology, the team has successfully identified the crucial metrics necessary to evaluate the success of this feature's implementation.
+
+
+Overall this section demonstrates RCA and GQM for all four new feature changes requested by the CourseLand client.
 
 
