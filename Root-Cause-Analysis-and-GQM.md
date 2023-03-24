@@ -41,6 +41,12 @@ After identifying the root cause of this feature request, mainly user preference
 - **Metrics**:
     - Poll users who identify as visually impaired and ask if dark mode helps
 
+**Question**: Dose dark mode improve user engagement and satisfaction?
+
+- **Metrics**:
+    - Poll users on their user satisfaction after the feature is implemented
+    - Observe the websites engagement metrics after the feature is implemented
+
 After employing RCM, the DimSpaces developers determined that user experience and accessibility are the primary reasons for requesting a dark mode feature. Following the GQM approach, the team now understands the metrics required to assess the effectiveness of this feature's implementation.
 
 # User Customizability
@@ -78,6 +84,12 @@ Upon determining the primary reasons for this feature request, which include use
 
 - **Metrics**:
     - Poll users who identify as visually impaired and or disabled and ask if this feature helps them
+
+**Question**: Dose the user customization feature improve user engagement and satisfaction?
+
+- **Metrics**:
+    - Poll users on their user satisfaction after the user customization feature is implemented
+    - Observe the websites engagement metrics after the user customization feature is implemented
 
 Upon utilizing RCM, the DimSpaces developers ascertained that the main drivers for requesting a user customizability feature are user experience and accessibility. By adopting the GQM methodology, the team has now identified the necessary metrics to evaluate the success of this feature's implementation.
 
@@ -117,13 +129,19 @@ Upon determining the primary reasons for this feature request, which include use
     - Poll users who how uploading a profile picture to personalize their account helps them use the platform
     - Observe the engagement metrics on the website and determine if they increase after the implementation of the feature
 
+**Question**: Dose having a profile picture help users identify each other?
+
+- **Metrics**:
+    - Poll users who how uploading a profile picture helps identify each other on the platform
+    - Observe the number of users connections with their friends on the LMS
+
 After employing RCM, the DimSpaces developers determined that the primary reasons for requesting a feature that enables users to add a profile picture to their account are user experience and engagement. By embracing the GQM approach, the team has now pinpointed the essential metrics to assess the effectiveness of this feature's implementation.
 
 # Kanban Board
 This section applies RCA and GQM methods to examine the request for a kanban feature to help students organize their assignments and tasks in the LMS.
 
 ## RCA
-The final feature requested by the client involves adding a kanban board to assist students in organizing their assignments and tasks. Using RCA, the development team pinpointed four crucial factors driving this request: efficiency, task management, performance, and user experience. The FBD provides a graphical illustration of these elements and the foundational reasons contributing to this feature's demand.
+The final feature requested by the client involves adding a kanban board to assist students in organizing their assignments and tasks. Using RCA, the development team pinpointed four crucial factors driving this request: efficiency, task management, performance, and user experience. The FBD illustrates these elements and the foundational reasons contributing to this feature's demand.
 
 ![fish-bone-diagrams-kanban-board-fbd drawio (1)](https://user-images.githubusercontent.com/54053006/227100284-dcfbfc66-f7e1-49ce-a2d2-30bb7252ff49.png)
 
@@ -148,9 +166,15 @@ Upon determining the primary reasons for this feature request, which include use
     - During the beta phase, record the average time it takes to complete an assignment and determine if it increases
 
 **Question**: How has implementing the kanban board feature affected user satisfaction, engagement, and task management?
+
 - **Metrics**:
     - Poll users measuring satisfaction with the kanban board feature
     - Observe the engagement metrics on the website and determine if they increase after the implementation of the feature
+
+**Question**: How can Dimspace ensure that a kanban board will not affect the performance of the rest of the website?
+- **Metrics**:
+   - Create a rigorous test suit to test constantly the existing functionality of the website
+   - Constantly reference the performance, load, and spike tests of the website and determine if there is a significant change
 
 By adopting the GQM methodology, the team has successfully identified the crucial metrics necessary to evaluate the success of this feature's implementation.
 
