@@ -59,28 +59,92 @@ This feature, since this mainly deals with website appearance, has similar root 
 
 Upon determining the primary reasons for this feature request, which include user preference and accessibility akin to dark mode, DimSpace needs to establish a quantifiable goal for implementing this feature. The following GQM outlines the process for incorporating the requested user customizability feature by the client.
 
-**Goal**: Successfully implement a dark mode feature to enhance user experience and accessibility.
+**Goal**: Successfully implement a user customizability feature that allows users to modify a website's font size, appearance, and colour to enhance user experience and accessibility.
 
-**Question**: What percentage of users prefer a dark mode UI?
+**Question**: What percentage of users use this user customizability feature?
     
 - **Metrics**:
 
-    - Results of user polls indicating that they prefer dark mode before development
-    - Record the number of users that toggle on dark mode
+    - Results of user polls indicating that they prefer this feature before development
+    - Record the number of users that use the user customizability section in the user settings
 
-**Question**: How can DimSpace effectively implement dark mode without affecting the existing website's performance?
-
-- **Metrics**:
-    - Measure the website's load times, memory, and latency, before implementation and then measure the same metrics after implementation
-    - Record the number of bugs encountered during the testing of this feature change
-
-**Question**: Dose dark mode helps people who have light sensitivity and colour blindness?
+**Question**: What are the specific customization options DimSpace should offer to the users?
 
 - **Metrics**:
-    - Poll users who identify as visually impaired and ask if dark mode helps
+    - Determine what competitors or similar sites offer customizability and build a checklist to check off the most important settings
+    - Poll the users before deployment on which aspects of the website they would like to modify
 
-## Profile Picture
+**Question**: Dose the user customization feature help impaired or disabled people?
+
+- **Metrics**:
+    - Poll users who identify as visually impaired and or disabled and ask if this feature helps them
+
+Upon utilizing RCM, the DimSpaces developers ascertained that the main drivers for requesting a user customizability feature are user experience and accessibility. By adopting the GQM methodology, the team has now identified the necessary metrics to evaluate the success of this feature's implementation.
+
+# Profile Picture
+In this section, RCA and GQM approaches are utilized to investigate the request for incorporating a new feature that allows adding a profile picture to the account within the LMS.
+
+## RCA
+
+The client's third requested feature entails the integration of an option enabling users to add a profile picture to their accounts in the LMS. Through RCA, the development team identified six key aspects underlying this request: security and verification, marketing and branding, user identification, compliance, engagement, and user preferences. The FBD offers a visual representation of these areas and the underlying motivations fueling the need for this feature.
+
 ![fish-bone-diagrams-profile-picture-fbd drawio](https://user-images.githubusercontent.com/54053006/227099562-e21c9adb-0b96-4940-aa90-cbf0653d4002.png)
 
-## Kanban Board
+The DimSpace team identifies that this feature mainly deals with user identification and engagement. DimSpace must be competitive compared to other LMS systems, so it must provide a sense of community. For that to be possible, users must have a better way of identifying each other than just their names. Once again, this feature request has nothing to do with the website's performance or quality; however, it is essential for building a community on the platform.
+
+## GQM
+
+Upon determining the primary reasons for this feature request, which include user identification and engagement, the following GQM outlines the process for incorporating this feature.
+
+**Goal**: Successfully implement a feature that allows users to upload a profile picture on a website to enhance user experience and engagement.
+
+**Question**: What percentage of users will upload a profile picture to their account?
+    
+- **Metrics**:
+
+    - Results of the number of users that want this feature through the use of polls
+    - Record the number of users that use this feature after deployment
+
+**Question**: How can DimSpace ensure that uploading a profile picture is intuitive?
+
+- **Metrics**:
+    - Measure the amount of clicks from login to uploading a profile picture to account page
+    - Poll the users about how intuative and easy the upload process is
+
+**Question**: How has the implementation increased user engagment on the platform?
+
+- **Metrics**:
+    - Poll users who how uploading a profile picture to personalize their account helps them use the platform
+    - Observe the egagement metrics on the website and determine if they increase after the implementation of the feature
+
+After employing RCM, the DimSpaces developers determined that the primary reasons for requesting a feature that enables users to add a profile picture to their account are user experience and engagement. By embracing the GQM approach, the team has now pinpointed the essential metrics to assess the effectiveness of this feature's implementation.
+
+# Kanban Board
+This section applies RCA and GQM methods to examine the request for a kanban feature to help students organize their assignments and tasks in the LMS.
+
+## RCA
+The final feature requested by the client involves adding a kanban board to assist students in organizing their assignments and tasks. Using RCA, the development team pinpointed four crucial factors driving this request: efficiency, task management, performance, and user experience. The FBD provides a graphical illustration of these elements and the foundational reasons that contribute to the demand for this feature.
+
 ![fish-bone-diagrams-kanban-board-fbd drawio (1)](https://user-images.githubusercontent.com/54053006/227100284-dcfbfc66-f7e1-49ce-a2d2-30bb7252ff49.png)
+
+The DimSpace team identifies that this feature mainly deals with user experience, task management, and efficiency. This feature is not standard for most LMS; however, a kanban board is beneficial in engineering and other fields that require task management. This tool could help students manage their tasks and improve their work efficiency. Like the previous feature changes, this one is not in response to poor performance and quality and is mainly in place to merge task management techniques in other fields into the LMS space.
+
+## GQM
+
+Upon determining the primary reasons for this feature request, which include user experence, task managment, and efficiency, the following GQM outlines the process for incorporating this feature.
+
+**Goal**: Successfully implement a kanban board feature in DimSpace to help students organize their assignments and tasks, thereby enhancing user experence, task managment, and efficiency.
+
+**Question**: What is the demand for a kanban board feature?
+    
+- **Metrics**:
+    - Results of the number of users that want this feature through the use of polls
+    - Record the number of users that use this feature after deployment
+
+**Question**: How will this feature impove the efficency of students getting their tasks done?
+    
+- **Metrics**:
+    - Results of the number of users that want this feature through the use of polls
+    - Record the number of users that use this feature after deployment
+
+
