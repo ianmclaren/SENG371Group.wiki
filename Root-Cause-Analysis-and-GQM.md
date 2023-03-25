@@ -178,6 +178,15 @@ Upon determining the primary reasons for this feature request, which include use
 
 By adopting the GQM methodology, the team has successfully identified the crucial metrics necessary to evaluate the success of this feature's implementation.
 
+# Frequent Actions
+This section runs root cause analysis and applies GQM methods on the frequent actions feature, which displays a user's most frequent actions on their homepage, as well as on each course's page.
+
+## RCA
+Using RCA, the development team found four areas driving this request: efficiency, accessibility, personalization, and user experience. The fish bone diagram below illustrates these categories and the reasons behind it.
+
+![fish-bone-diagrams-frequent-actions-fbd drawio](https://user-images.githubusercontent.com/50898635/227743021-604e0514-f507-4d7c-bf9b-c54bf83fea1f.png)
+
+The team notices that this feature deals heavily with user experience, personalization, and efficiency when using the learning management system. This feature seems very beneficial in helping students jump right back into their tasks and improve their work efficiency. Another pro is the ability to make it more accessible, reducing the number of menus, and making the experience for screen readers easier. Overall this is a feature that is mainly worried about user experience and efficiency, and not related to DimSpace's appearance or security.
 
 Overall this section demonstrates RCA and GQM for all four new feature changes requested by the CourseLand client.
 
