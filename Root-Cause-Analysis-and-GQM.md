@@ -188,6 +188,36 @@ Using RCA, the development team found four areas driving this request: efficienc
 
 The team notices that this feature deals heavily with user experience, personalization, and efficiency when using the learning management system. This feature seems very beneficial in helping students jump right back into their tasks and improve their work efficiency. Another pro is the ability to make it more accessible, reducing the number of menus, and making the experience for screen readers easier. Overall this is a feature that is mainly worried about user experience and efficiency, and not related to DimSpace's appearance or security.
 
+## GQM
+
+After identifying the primary reasons for this feature request, including user experience, personalization, and efficiency, the following GQM outlines the process for incorporating this feature.
+
+**Goal**: Successfully implement a frequent actions feature in DimSpace to help users access their most frequent actions efficiently, enhancing user experience, personalization, and efficiency.
+
+**Question**: What is the demand for a frequent actions feature?
+
+- **Metrics**:
+    - Results of the number of users that want this feature through the use of polls
+    - Record the number of users that use this feature after deployment
+
+**Question**: How will this feature improve users' efficiency in accessing their frequent actions?
+
+- **Metrics**:
+    - Poll users if this feature helps them access their frequent actions faster
+    - During the beta phase, record the average time it takes for users to access their frequent actions and determine if it decreases
+
+**Question**: How has implementing the frequent actions feature affected user satisfaction, engagement, and personalization?
+
+- **Metrics**:
+    - Poll users measuring satisfaction with the frequent actions feature
+    - Observe the engagement metrics on the website and determine if they increase after the implementation of the feature
+
+**Question**: How can DimSpace ensure that the frequent actions feature will not affect the performance of the rest of the website?
+
+- **Metrics**:
+   - Create a rigorous test suite to test constantly the existing functionality of the website
+   - Constantly reference the performance, load, and spike tests of the website and determine if there is a significant change
+
+By adopting the GQM methodology, the team has successfully identified the crucial metrics necessary to evaluate the success of this feature's implementation.
+
 Overall this section demonstrates RCA and GQM for all four new feature changes requested by the CourseLand client.
-
-
