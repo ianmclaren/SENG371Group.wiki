@@ -221,3 +221,45 @@ After identifying the primary reasons for this feature request, including user e
 By adopting the GQM methodology, the team has successfully identified the crucial metrics necessary to evaluate the success of this feature's implementation.
 
 Overall this section demonstrates RCA and GQM for all four new feature changes requested by the CourseLand client.
+
+# Calendar Export
+
+This section performs RCA and GQM for the calendar export feature of the LMS system.
+
+## RCA
+
+The feature specified is the ability to export the calendar of coursework from the LMS. Performing RCA, the developers identified four domains for the causes. These domains include efficiency, obligation management, accessibility, and user preference. Below is a fishbone diagram (FBD) visualizing these domains with the underlying causes for the feature request.
+
+![FBDiagramCalendar](https://user-images.githubusercontent.com/74076959/227806638-4e79da51-dde5-4cc7-b010-2077cfaee9d5.PNG)
+
+This feature is highly tied to user experience and DimSpace's compatibility with external tools. This is important not only for user experience but for accessibility, as it allows anyone who requires an external tool to use it.
+
+## GQM
+After identifying the root cause of this feature request, mainly user preference and accessibility, DimSpace must identify an objective measure for implementing this feature. Below is the GQM for implementing the dark mode feature that the client requested.
+
+**Goal**: Successfully implement an export to .ics file option for the calendar feature.
+
+**Question**: What percentage of students use a calendar application to manage their obligations?
+    
+- **Metrics**:
+
+    - Results of user polls stating what percentage of students use an external application for a calendar
+    - Record the number of users that download the .ics file
+
+**Question**: Does an export feature help students manage their obligations?
+
+- **Metrics**:
+    - Record the number of users that download the .ics file
+    - Poll users who use already use an external tool on whether this streamlines the process
+
+**Question**: Dose this help people with accessibility issues to use an external calendar application?
+
+- **Metrics**:
+    - Poll users who identify as disabled on what systems they use to manage their coursework
+
+**Question**: Dose the export feature improve user satisfaction?
+
+- **Metrics**:
+    - Poll users on their user satisfaction after the feature is implemented
+
+After employing RCM, the DimSpaces developers determined that user experience and accessibility are the primary reasons for requesting the calendar export feature. Following the GQM approach, the team now understands the metrics required to assess the effectiveness of this feature's implementation.
