@@ -3,6 +3,8 @@ During Milestone four, this project’s client Course Land requested four signif
 2. Add a user customizability feature that allows for the modification of fonts, site colours, and themes
 3. Add a feature that allows users to add a profile picture to your account
 4. Add a feature that adds a Kanban for assignment and task organization
+5. Adds a feature for frequent actions that shows a user's most done actions in the front page
+6. Add a feature to allow for exporting a calendar with a user's courses' due dates
 
 Since these features are not trivial, performing a proper Root Cause Analysis (RCA) is essential to understand the underlying causes of why the client wants the developing team to implement these features. The following section outlines in detail the RCA for each of the new features the client requests and, additionally, performs GQM to define an appropriate measure for the success of completing each request.
 
