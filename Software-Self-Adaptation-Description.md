@@ -1,0 +1,1 @@
+This project adopts self-adaptation in several ways to provide users a personalized and optimized learning experience.
