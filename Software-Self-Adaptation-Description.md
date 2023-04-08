@@ -1,1 +1,1 @@
-This project adopts self-adaptation in several ways to provide users a personalized and optimized learning experience.
+This project creatively applies software self-adaptation in one primary way with the Frequent Actions header. Below is how this feature appears on the website.
